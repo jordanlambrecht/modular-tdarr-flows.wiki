@@ -1,1 +1,1 @@
-<content here>
+Note: You do not need to add optional library variables. They will default to false. That way, you can pick and choose which extra features you want to enable without worrying about cluttering up your variables tab.
