@@ -1,3 +1,5 @@
+# Introduction
+
 I have several plex users that have older TVs, so each video should have a base
 aac 2ch regardless of quality. Additional qualities might be added, depending on
 the source audio. A few example scenarios:
@@ -9,6 +11,11 @@ the source audio. A few example scenarios:
 - Source: 2ch AAC | Outcome: 2ch AAC
 - Source: mono, any codec | Outcome: 2ch AAC
 - Commentary | Not altered unless `remove_commentary` is `true`
+
+The only allowed audio formats are AAC and AC3, all other formats will be
+discarded.
+
+The following are discarded: dca,dts,flac,mp2,mp3,truehd,vorbis,wav,wma,eac3.
 
 **PLEASE NOTE: THIS FLOW CONTAINS CUSTOM-WRITTEN PLUGINS THAT HAVE NOT YET BEEN
 MERGED INTO HaveAGitGat/Tdarr_Plugins. FOR NOW, YOU WILL NEED TO MANUALLY
@@ -26,4 +33,5 @@ edit button, and copy the code in.
 
 ## Current Related Issues
 
-_none_
+- Audio transcoding
+  [#6](https://github.com/jordanlambrecht/modular-tdarr-flows/issues/6)
