@@ -1,3 +1,5 @@
+# Introduction
+
 At the core functionality of our modular system are variables. They drive all
 aspects of our flows and keep you from having to need to hunt down and tinker
 with 100s of plugin settings. It allows for a "set it and forget it" approach
