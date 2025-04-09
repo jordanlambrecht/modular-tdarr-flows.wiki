@@ -1,5 +1,3 @@
-# 🧮 Variables
-
 At the core functionality of our modular system are variables. They drive all
 aspects of our flows and keep you from having to need to hunt down and tinker
 with 100s of plugin settings. It allows for a "set it and forget it" approach
@@ -59,34 +57,29 @@ without worrying about cluttering up your variables tab.
 
 Here is the complete list of available library variables.
 
-| Variable                                              | Key Example                                        | Used By Flow                   | Arg                                                         | Note                                                                     |
-| ----------------------------------------------------- | -------------------------------------------------- | ------------------------------ | ----------------------------------------------------------- | ------------------------------------------------------------------------ | --- | --------- | ----- | ----------------- |
-| name                                                  | MOVIES                                             | All                            | `{{{args.userVariables.library.name}}}`                     | Must be all uppercase. Options: MOVIES, TV, ANIME, SPORTS, MASTERCLASS   |
-| enable_control_flow                                   | true                                               | All                            | `{{{args.userVariables.library.enable_control_flow}}}`      | Prevents returning to the controller                                     |
-| enable_initialization                                 | true                                               | Controller & Initialization    | `{{{args.userVariables.library.enable_initialization}}}`    | lowercase, true/false                                                    |
-| enable_subs_cleaning                                  | true                                               | Controller & Subs Cleaning     | `{{{args.userVariables.library.enable_subs_cleaning}}}`     | lowercase, true/false                                                    |
-| enable_audio_cleaning                                 | true                                               | Controller & Audio Cleaning    | `{{{args.userVariables.library.enable_audio_cleaning}}}`    | lowercase, true/false                                                    |
-| enable_audio_transcoding                              | true                                               | Controller & Audio Transcoding | `{{{args.userVariables.library.enable_audio_transcoding}}}` | lowercase, true/false                                                    |
-| enable_video_transcoding                              | true                                               | Controller & Video Transcoding | `{{{args.userVariables.library.enable_video_transcoding}}}` | lowercase, true/false                                                    |
-| enable_notifications                                  | true                                               | Controller & Notification      | `{{{args.userVariables.library.enable_notifications}}}`     | lowercase, true/false                                                    |
-| enable_cleanup                                        | true                                               | Controller & Cleanup           | `{{{args.userVariables.library.enable_cleanup}}}`           | lowercase, true/false                                                    |
-| quality_level                                         | 21                                                 | Video Transcoding              | `{{{args.userVariables.library.quality_level}}}`            | 18 to 25 recommended. lower = higher quality. Only used for CPU encoding |     | use_nvenc | false | Video Transcoding |
-| `{{{args.userVariables.library.use_nvenc}}}`          | lowercase, true/false                              |                                |
-| ffmpeg_preset                                         | slower                                             | Video Transcoding              |
-| `{{{args.userVariables.library.ffmpeg_preset}}}`      | lowercase. Options: slower,                        |
-| slow, medium, fast, faster. NVENC cannot use 'slower' |                                                    | use_foreign                    | false                                                       |
-| Subtitle                                              | `{{{args.userVariables.library.use_foreign}}}`     | Optional                       |                                                             |
-| use_checkpoints                                       | false                                              | Controller                     |
-| `{{{args.userVariables.library.useCheckpoints}}}`     | Optional. Should we                                |
-| overrwrite the source file after each flow?           |                                                    | check_hardlinks                | true                                                        |
-| Controller                                            | `{{{args.userVariables.library.check_hardlinks}}}` | Optional.                      |
-| Filter check to see if video is hard linked anywhere. |                                                    | keep_8ch_audio                 | true                                                        |
-| Audio Transcoding                                     | `{{{args.userVariables.library.keep_8ch_audio}}}`  |
-| Optional. Defaults to false                           |                                                    | remove_commentary              | true                                                        | Audio Transcoding                                                        |
-| `{{{args.userVariables.library.remove_commentary}}}`  | Optional. Defaults to                              |
-| false                                                 |                                                    | use_unraid                     | true                                                        | Cleanup                                                                  |
-| `{{{args.userVariables.library.enable_unraid}}}`      | Sets file permissions for                          |
-| unraid setups. Defaults to false                      |
+| Variable                 | Key Example | Used By Flow                   | Arg                                                         | Note                                                                                                                  |
+| ------------------------ | ----------- | ------------------------------ | ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| name                     | MOVIES      | All                            | `{{{args.userVariables.library.name}}}`                     | Must be all uppercase. Options: MOVIES, TV, ANIME, SPORTS, MASTERCLASS                                                |
+| enable_control_flow      | true        | All                            | `{{{args.userVariables.library.enable_control_flow}}}`      | Prevents returning to the controller                                                                                  |
+| enable_initialization    | true        | Controller & Initialization    | `{{{args.userVariables.library.enable_initialization}}}`    | **Coming Soon** lowercase, true/false                                                                                 |
+| enable_subs_cleaning     | true        | Controller & Subs Cleaning     | `{{{args.userVariables.library.enable_subs_cleaning}}}`     | lowercase, true/false                                                                                                 |
+| enable_audio_cleaning    | true        | Controller & Audio Cleaning    | `{{{args.userVariables.library.enable_audio_cleaning}}}`    | lowercase, true/false                                                                                                 |
+| enable_audio_transcoding | true        | Controller & Audio Transcoding | `{{{args.userVariables.library.enable_audio_transcoding}}}` | lowercase, true/false                                                                                                 |
+| enable_video_transcoding | true        | Controller & Video Transcoding | `{{{args.userVariables.library.enable_video_transcoding}}}` | lowercase, true/false                                                                                                 |
+| enable_notifications     | true        | Controller & Notification      | `{{{args.userVariables.library.enable_notifications}}}`     | lowercase, true/false                                                                                                 |
+| enable_cleanup           | true        | Controller & Cleanup           | `{{{args.userVariables.library.enable_cleanup}}}`           | lowercase, true/false                                                                                                 |
+| quality_level            | 21          | Video Transcoding              | `{{{args.userVariables.library.quality_level}}}`            | 18 to 25 recommended. lower = higher quality. Only used for CPU encoding                                              |
+| is_animated              | true        | Video Transcoding              | `{{{args.userVariables.library.is_animated}}}`              | Only used for cpu transcoding. Defaults to false.                                                                     |
+| use_nvenc                | false       | Video Transcoding              | `{{{args.userVariables.library.use_nvenc}}}`                | lowercase, true/false                                                                                                 |
+| ffmpeg_preset            | slower      | Video Transcoding              | `{{{args.userVariables.library.ffmpeg_preset}}}`            | lowercase. Options: slower, slow, medium, fast, faster. NVENC cannot use 'slower'                                     |
+| nvenc_preset             | 7           | Video Transcoding              | `{{{args.userVariables.library.ffmpeg_preset}}}`            | **Coming Soon** FFMPEG 7 changed how nvenc uses presets. Options: 1 through 7, 7 being the highest quality            |
+| use_foreign              | false       | Subtitle                       | `{{{args.userVariables.library.use_foreign}}}`              | Optional                                                                                                              |
+| use_checkpoints          | false       | Controller                     | `{{{args.userVariables.library.useCheckpoints}}}`           | Optional. Should we overrwrite the source file after each flow?                                                       |
+| check_hardlinks          | true        | Controller                     | `{{{args.userVariables.library.check_hardlinks}}}`          | Optional. Filter check to see if video is hard linked anywhere.                                                       |
+| keep_8ch_audio           | true        | Audio Transcoding              | `{{{args.userVariables.library.keep_8ch_audio}}}`           | **Coming Soon** Optional. Defaults to false                                                                           |
+| remove_commentary        | true        | Audio Transcoding              | `{{{args.userVariables.library.remove_commentary}}}`        | **Coming Soon** Optional. Defaults to false                                                                           |
+| use_unraid               | true        | Cleanup                        | `{{{args.userVariables.library.enable_unraid}}}`            | **Coming Soon** Sets file permissions for unraid setups. Defaults to false                                            |
+| is_foreign               | false       | Audio Transcoding              | `{{{args.userVariables.library.enable_unraid}}}`            | Optional. Defaults to false. Used for putting foreign audio in front of English should sonarr/radarr connections fail |
 
 ## Minimum Required Library Variables
 
