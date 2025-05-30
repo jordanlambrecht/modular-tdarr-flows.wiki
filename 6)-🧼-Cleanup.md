@@ -1,7 +1,11 @@
 # Introduction
 
-**COMING SOON**
+> _🚧 Coming Soon 🚧_
 
-## Current related issues
+## Philosophy
 
-_none_
+## Flow Breakdown
+
+## Current Related Issues
+
+none.

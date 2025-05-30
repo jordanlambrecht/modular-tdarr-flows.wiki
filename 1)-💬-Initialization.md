@@ -1,6 +1,11 @@
-**COMING SOON**
+# Introduction
+
+> _🚧 Coming Soon 🚧_
+
+## Philosophy
+
+## Flow Breakdown
 
 ## Current Related Issues
 
-- Suggestion: reorder streams
-  [#12](https://github.com/jordanlambrecht/modular-tdarr-flows/issues/12)
+- Suggestion: reorder streams #12

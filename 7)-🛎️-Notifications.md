@@ -1,7 +1,11 @@
 # Introduction
 
-**COMING SOON**
+> _🚧 Coming Soon 🚧_
+
+## Philosophy
+
+## Flow Breakdown
 
 ## Current Related Issues
 
-- [Issue: sonarr notification #11](https://github.com/jordanlambrecht/modular-tdarr-flows/issues/11)
+- [x] Issue: sonarr notification #6

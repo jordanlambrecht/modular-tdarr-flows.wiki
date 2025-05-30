@@ -1,10 +1,10 @@
 # Introduction
 
+> _🚧 Work in progress 🚧_
+
 Since I take advantage of three nodes (two mac, one PC), I have a few logic
 flows specific to my setup. If you have a different setup or only use one node,
 you'll have to adjust these flows accordingly.
-
-_More content coming soon. Incomplete wiki page_
 
 ## My Setup
 

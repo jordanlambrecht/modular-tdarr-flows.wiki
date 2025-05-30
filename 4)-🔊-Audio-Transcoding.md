@@ -33,5 +33,4 @@ edit button, and copy the code in.
 
 ## Current Related Issues
 
-- Audio transcoding
-  [#6](https://github.com/jordanlambrecht/modular-tdarr-flows/issues/6)
+- Audio transcoding #6
