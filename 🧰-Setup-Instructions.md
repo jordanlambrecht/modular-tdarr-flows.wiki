@@ -1,6 +1,23 @@
 # Introduction
 
-_Work in progress_
+> _🚧 Work in progress 🚧_
+
+## STEP 0: Install Custom Plugins
+
+Before you can use these flows, you will need to install a few custom plugins
+that I've written. There are currently pending pull requests for these plugins
+in the tdarr-plugins repo, but until they are merged, you will need to create
+custom plugins in your Tdarr instance and copy/paste the code from the links
+below.
+
+There are three plugins you need to install:
+
+1. [jordy_Remove_Audio_By_Codec_Channels.js](/plugins/jordy_Remove_Audio_By_Codec_Channels.js)
+2. [jordy_Upmix_Mono_to_Stereo.js](/plugins/jordy_Upmix_Mono_to_Stereo.js)
+3. [jordy_filter_by_audio_codec_and_channels.js](/plugins/jordy_filter_by_audio_codec_and_channels.js)
+
+Please refer to the [[🕹️ Custom Plugins (beta)]] wiki page for install
+instructions.
 
 ## Step 1: Flow Creation
 

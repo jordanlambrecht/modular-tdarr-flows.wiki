@@ -1,7 +1,8 @@
 # QUICK LINKS
 
-- [🧰 Setup Instructions](https://github.com/jordanlambrecht/modular-tdarr-flows/wiki/%F0%9F%A7%B0-Setup-Instructions)
-- [🧮 Variables](https://github.com/jordanlambrecht/modular-tdarr-flows/wiki/%F0%9F%A7%AE-Variables)
+- [[🧰 Setup Instructions]]
+- [[🧮 Variables]]
+- [[🕹️ Custom Plugins (beta)]]
 
 # FLOW SCREENSHOTS
 
