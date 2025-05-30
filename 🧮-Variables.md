@@ -79,7 +79,7 @@ Here is the complete list of available library variables.
 | check_hardlinks          | true        | Controller                     | `{{{args.userVariables.library.check_hardlinks}}}`          | Optional. Filter check to see if video is hard linked anywhere.                                                       |
 | keep_8ch_audio           | true        | Audio Transcoding              | `{{{args.userVariables.library.keep_8ch_audio}}}`           | **Coming Soon** Optional. Defaults to false                                                                           |
 | remove_commentary        | true        | Audio Transcoding              | `{{{args.userVariables.library.remove_commentary}}}`        | **Coming Soon** Optional. Defaults to false                                                                           |
-| use_unraid               | true        | Cleanup                        | `{{{args.userVariables.library.enable_unraid}}}`            | **Coming Soon** Sets file permissions for unraid setups. Defaults to false                                            |
+| enable_unraid            | true        | Cleanup                        | `{{{args.userVariables.library.enable_unraid}}}`            | **Coming Soon** Sets file permissions for unraid setups. Defaults to false                                            |
 | is_foreign               | false       | Audio Transcoding              | `{{{args.userVariables.library.enable_unraid}}}`            | Optional. Defaults to false. Used for putting foreign audio in front of English should sonarr/radarr connections fail |
 
 ## Minimum Required Library Variables
