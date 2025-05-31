@@ -81,6 +81,8 @@ Here is the complete list of available library variables.
 | remove_commentary        | true        | Audio Transcoding              | `{{{args.userVariables.library.remove_commentary}}}`        | Optional. Defaults to false                                                                                           |
 | enable_unraid            | true        | Cleanup                        | `{{{args.userVariables.library.enable_unraid}}}`            | Sets file permissions for unraid setups. Defaults to false                                                            |
 | is_foreign               | false       | Audio Transcoding              | `{{{args.userVariables.library.enable_unraid}}}`            | Optional. Defaults to false. Used for putting foreign audio in front of English should sonarr/radarr connections fail |
+| flowErrorThreshold       | 4           | Initialization                 | `{{{args.userVariables.library.flowErrorThreshold}}}`       | Optional. Only use if you want it something other than the default. Default: 5                                        |
+| pluginErrorThreshold     | 3           | Initialization                 | `{{{args.userVariables.library.pluginErrorThreshold}}}`     | Optional. Only use if you want it something other than the default. Default: 2                                        |
 
 ## Minimum Required Library Variables
 
