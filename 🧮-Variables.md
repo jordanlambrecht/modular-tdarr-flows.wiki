@@ -88,6 +88,7 @@ Here is the complete list of available library variables.
 | use_minimum_filesize_boundary | true        | Video Transcoding                     | `{{{args.userVariables.library.use_minimum_filesize_boundary}}}` | If a file is under a pre-determined size, do not run video transcoding.                                                |                         | false                                           |
 | set_minimum_filesize_boundary | 2.5GB       | Video Transcoding                     | `{{{args.userVariables.library.set_minimum_filesize_boundary}}}` | If using `use_minimum_filesize_boundary`, set the min size in GB, KB, or MB.                                           |                         | 4.5GB for MOVIES, 1.5GB for ANIME, 2.5GB for TV |
 | filesize_holdForReview        | true        | Video Transcoding                     | `{{{args.userVariables.library.filesize_holdForReview}}}`        | If a video is flagged as too small, should we hold for review or automatically not transcode it?                       |                         | true                                            |
+| target_resolution             | 1080        | Video Transcoding                     | `{{{args.userVariables.library.target_resolution}}}`             | Add thgis for downscaling. Must be lower than source. Options: `480`, `720`, `1080`, `2160`.                           |                         | N/A                                             |
 
 ## General Rules of Thumb
 
